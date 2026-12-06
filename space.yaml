@@ -1,0 +1,9 @@
+id: voice-models-public
+title: "Voice models (public packs)"
+category: ai-training
+category_title: "AI training & models"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the voice-models space: 2 complete public packs."
+license: MIT
+env: []

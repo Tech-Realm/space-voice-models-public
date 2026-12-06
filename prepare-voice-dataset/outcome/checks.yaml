@@ -1,0 +1,10 @@
+checks:
+  - name: voice-dataset-good
+    run: "W=$(mktemp -d); python3 $LP_PACK_DIR/code/make_voice_fixture.py $W good >/dev/null && python3 $LP_PACK_DIR/code/check_voice_dataset.py $W"
+    expect_regex: "3 clips, 0\\.12 min, 0 problems"
+  - name: voice-dataset-bad-caught
+    description: "missing consent, wrong rate, too short, digits, missing wav"
+    run: "W=$(mktemp -d); python3 $LP_PACK_DIR/code/make_voice_fixture.py $W bad >/dev/null; python3 $LP_PACK_DIR/code/check_voice_dataset.py $W; test $? -eq 1 && echo CAUGHT"
+    expect_regex: "consent\\.txt missing[\\s\\S]*digits[\\s\\S]*44100 Hz[\\s\\S]*outside[\\s\\S]*wav missing[\\s\\S]*CAUGHT"
+rubric:
+  - "Output matches spec/SPEC.md Goal."

@@ -1,0 +1,15 @@
+checks:
+  - name: wer-pairs
+    description: "3 pairs, 2 errors over 10 reference words"
+    run: "python3 $LP_PACK_DIR/code/wer.py --pairs $LP_PACK_DIR/outcome/fixtures/pairs.tsv"
+    expect_stdout: "WER 0.200"
+  - name: wer-threshold
+    run: "python3 $LP_PACK_DIR/code/wer.py 'a b c d' 'a x c' --max 0.2"
+    expect_exit: 1
+  - name: local-whisper-smoke
+    description: "macOS say + whisper-cli medium, free"
+    run: "bash $LP_PACK_DIR/code/asr_smoke.sh"
+    expect_regex: "WER 0\\.(0|1)\\d\\d"
+    timeout: 600
+rubric:
+  - "Output matches spec/SPEC.md Goal."

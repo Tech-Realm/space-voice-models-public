@@ -1,0 +1,87 @@
+{
+  "0.1.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 14.43
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:28:55",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "whisper-cli-mac",
+        "run": "r_9d233ccb43",
+        "secs": 13.5
+      },
+      {
+        "at": "2026-12-04T18:03:07",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "whisper-cli-mac",
+        "run": "r_fcf350a1fa",
+        "secs": 20.86
+      },
+      {
+        "at": "2026-12-04T18:03:27",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "whisper-cli-mac",
+        "run": "r_69cfb79227",
+        "secs": 20.14
+      },
+      {
+        "at": "2026-12-04T18:03:47",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "whisper-cli-mac",
+        "run": "r_ed0db4d4da",
+        "secs": 19.35
+      },
+      {
+        "at": "2026-12-04T18:19:43",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "whisper-cli-mac",
+        "run": "r_f95ec8887b",
+        "secs": 10.62
+      },
+      {
+        "at": "2026-12-04T18:19:50",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "whisper-cli-mac",
+        "run": "r_40fe937809",
+        "secs": 6.86
+      },
+      {
+        "at": "2026-12-04T18:20:00",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "whisper-cli-mac",
+        "run": "r_e86024a698",
+        "secs": 9.65
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 3,
+    "reliability": {
+      "ok": 7,
+      "total": 7
+    },
+    "route": "whisper-cli-mac",
+    "run": "r_e86024a698",
+    "secs": 9.65,
+    "total": 3
+  }
+}

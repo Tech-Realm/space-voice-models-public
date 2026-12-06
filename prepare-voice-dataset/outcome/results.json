@@ -1,0 +1,87 @@
+{
+  "0.1.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 1.28
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:29:48",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "python-stdlib",
+        "run": "r_120c0ac71f",
+        "secs": 0.43
+      },
+      {
+        "at": "2026-12-04T18:03:07",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "python-stdlib",
+        "run": "r_61ca9bc31c",
+        "secs": 3.4
+      },
+      {
+        "at": "2026-12-04T18:03:08",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "python-stdlib",
+        "run": "r_04052ec0e2",
+        "secs": 1.07
+      },
+      {
+        "at": "2026-12-04T18:03:11",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "python-stdlib",
+        "run": "r_9bbd227c61",
+        "secs": 2.96
+      },
+      {
+        "at": "2026-12-04T18:19:37",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "python-stdlib",
+        "run": "r_7a79405298",
+        "secs": 0.28
+      },
+      {
+        "at": "2026-12-04T18:19:38",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "python-stdlib",
+        "run": "r_aba945930c",
+        "secs": 0.34
+      },
+      {
+        "at": "2026-12-04T18:19:38",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "python-stdlib",
+        "run": "r_b40b15e0b5",
+        "secs": 0.45
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 2,
+    "reliability": {
+      "ok": 7,
+      "total": 7
+    },
+    "route": "python-stdlib",
+    "run": "r_b40b15e0b5",
+    "secs": 0.45,
+    "total": 2
+  }
+}

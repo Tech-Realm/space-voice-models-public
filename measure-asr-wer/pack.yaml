@@ -1,0 +1,36 @@
+name: measure-asr-wer
+version: 0.1.0
+category: ai-training
+summary: "Measure speech-to-text accuracy as word error rate: score transcripts against references, with a free local smoke test (macOS say -> whisper-cli -> WER under 0.2)."
+needs: {env: [], tools: [python3]}
+tested_with: [claude-opus-5-5]
+license: MIT
+rights: "Our own code and spec; third-party tools/models keep their own licenses (see refs)"
+status: tested
+proven: false
+public_candidate: true
+routes:
+  - id: whisper-cli-mac
+    cost: local
+    run: "bash code/asr_smoke.sh"
+    needs: {tools: [python3, whisper-cli, say, afconvert], env: []}
+    note: "ggml-medium.bin in ~/.cache/whisper-models on the Mac"
+  - id: python-stdlib
+    cost: local
+    run: "python3 code/wer.py --pairs pairs.tsv"
+    needs: {tools: [python3], env: []}
+level: L2
+outcome_id: measure-asr-accuracy
+verification: L2
+outcome: "WER for a speech recogniser on a held-out set"
+inputs: "reference/hypothesis pairs or audio"
+tools: "python3"
+compute: own
+domain_knowledge: "spec/SPEC.md + refs/refs.yaml"
+evidence: "outcome/results.json (run r_9d233ccb43, route whisper-cli-mac, 2026-12-04; 3 checks passed)"
+reliability: "1/1"
+cost: "measured: ~13.5s local compute per run, API $0 (free route whisper-cli-mac)"
+compatibility: "macOS 15+ Apple silicon (author machine); Linux + CUDA for GPU routes"
+paid_required: false
+own_route: whisper-cli-mac
+authored_by: agent:content

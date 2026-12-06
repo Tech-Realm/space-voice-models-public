@@ -1,0 +1,32 @@
+name: prepare-voice-dataset
+version: 0.1.0
+category: ai-training
+summary: "Get a TTS voice dataset ready before training: LJSpeech layout, mono 16-bit at one sample rate, 1-15 s clips, numbers spelled out, total minutes counted and a consent file present."
+needs: {env: [], tools: [python3]}
+tested_with: [claude-opus-5-5]
+license: MIT
+rights: "Our own code and spec; third-party tools/models keep their own licenses (see refs)"
+status: tested
+proven: false
+public_candidate: true
+routes:
+  - id: python-stdlib
+    cost: local
+    run: "python3 code/check_voice_dataset.py dataset --rate 22050 --min-minutes 20"
+    needs: {tools: [python3], env: []}
+    note: "resample with ffmpeg -ar 22050 -ac 1 -sample_fmt s16"
+level: L2
+outcome_id: prepare-voice-dataset
+verification: L2
+outcome: "Validated, consented TTS dataset"
+inputs: "wavs + metadata.csv + consent.txt"
+tools: "python3"
+compute: own
+domain_knowledge: "spec/SPEC.md + refs/refs.yaml"
+evidence: "outcome/results.json (run r_120c0ac71f, route python-stdlib, 2026-12-04; 2 checks passed)"
+reliability: "1/1"
+cost: "measured: ~0.43s local compute per run, API $0 (free route python-stdlib)"
+compatibility: "macOS 15+ Apple silicon (author machine); Linux + CUDA for GPU routes"
+paid_required: false
+own_route: python-stdlib
+authored_by: agent:content

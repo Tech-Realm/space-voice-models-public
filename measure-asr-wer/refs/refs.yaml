@@ -1,0 +1,2 @@
+refs:
+  - {url: "https://github.com/ggml-org/whisper.cpp", rights: "link-only", note: "MIT"}
